@@ -1,115 +1,149 @@
 
-<!-- PROFILE HEADER -->
-
+<!-- ANIMATED HEADER -->
 <div align="center">
 
-# Diksha Dewangan
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4B0082,100:8B5CF6&height=200&section=header&text=DIKSHA%20DEWANGAN&fontSize=45&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20AI%20%26%20Full%20Stack&descAlignY=58&descSize=16"/>
 
-### Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Developing+Scalable+Web+Applications;Learning+Something+New+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=B794F4&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+profile!;Building+Ideas+Into+Reality;Exploring+AI+%26+Machine+Learning;Turning+Coffee+Into+Code;Always+Learning.+Always+Building." />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dikshadewangan21)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diksha-dewangan-a50144316/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/diksha_dwngn/)
+<a href="https://github.com/dikshadewangan21">
+<img src="https://komarev.com/ghpvc/?username=dikshadewangan21&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/dikshadewangan21?tab=followers">
+<img src="https://img.shields.io/github/followers/dikshadewangan21?style=for-the-badge&color=8B5CF6&label=FOLLOWERS"/>
+</a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## `01` — About Me
 
-Hello! I'm Diksha, a Computer Science undergraduate passionate about software development and emerging technologies.
+```yaml
+name: Diksha Dewangan
+education: B.Tech Computer Science & Engineering
+college: SSIPMT, Raipur
+role: Aspiring Software Engineer
+interests:
+  - Software Development
+  - Full Stack Development
+  - Artificial Intelligence
+  - Machine Learning
+  - Problem Solving
+currently_focusing:
+  - Data Structures & Algorithms
+  - Backend Development
+  - Building Real World Projects
+```
 
-- 🎓 B.Tech in Computer Science & Engineering — SSIPMT, Raipur
-- 💻 Interested in Software Engineering, Backend Development and AI/ML
-- 🚀 Building practical projects that solve real-world problems
-- 🧠 Improving my Data Structures & Algorithms skills
-- 🌱 Continuously learning and exploring new technologies
-- 🤝 Interested in collaborating on meaningful projects
+I enjoy transforming ideas into practical applications and exploring technologies that solve real-world problems.
 
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js" />
-</p>
-
-### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react" />
-</p>
-
-### Backend & Database
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,sqlite,mysql" />
-</p>
-
-### Tools & Platforms
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
+- Building AI-powered and full-stack applications.
+- Exploring backend engineering and scalable systems.
+- Learning through projects, experimentation and problem-solving.
+- Always curious about what's next in technology.
 
 ---
 
-## 🚀 Featured Projects
-
-### 01. PrepPilot — AI Interview Preparation Platform
-
-An AI-powered interview preparation platform that helps candidates prepare for interviews through resume analysis, personalized questions and interview evaluation.
-
-**Tech:** React, FastAPI, Python, SQLAlchemy, SQLite, JWT, LLM APIs
-
-🔗 [Repository](https://github.com/dikshadewangan21/PrepPilot) | [Live Demo](https://prep-pilot-azure.vercel.app/)
-
-### 02. ClimateTwin AI — Digital Twin of India's Climate
-
-An AI-powered climate digital twin focused on climate forecasting, district-level insights and climate risk analysis.
-
-**Tech:** Python, Machine Learning, LSTM, React, APIs
-
-🔗 [Repository](https://github.com/dikshadewangan21/Climate-Digital-Twin) | [Live Demo](https://climate-digital-twin-blond.vercel.app/)
-
-### 03. Lab-Loop
-
-A software development project focused on building practical solutions.
-
-🔗 [Repository](https://github.com/dikshadewangan21/Lab-Loop)
-
----
-
-## 📊 GitHub Analytics
+## `02` — Tech Arsenal
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dikshadewangan21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+### Languages
+<img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshadewangan21&layout=compact&theme=tokyonight&hide_border=true" />
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
+
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=fastapi,sqlite&theme=dark"/>
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+
+</div>
+
+---
+
+## `03` — Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/dikshadewangan21/PrepPilot">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dikshadewangan21&repo=PrepPilot&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/dikshadewangan21/Climate-Digital-Twin">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dikshadewangan21&repo=Climate-Digital-Twin&theme=tokyonight&hide_border=true"/>
+</a>
+
+<a href="https://github.com/dikshadewangan21/Lab-Loop">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dikshadewangan21&repo=Lab-Loop&theme=tokyonight&hide_border=true"/>
+</a>
+
+</div>
+
+### ⚡ What I'm Building
+
+| Project | Description |
+|---|---|
+| **PrepPilot** | AI-powered interview preparation platform |
+| **ClimateTwin AI** | AI-powered climate digital twin |
+| **Lab-Loop** | Practical software development project |
+
+---
+
+## `04` — GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dikshadewangan21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshadewangan21&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dikshadewangan21&theme=tokyo-night&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=dikshadewangan21&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in learning, building and connecting with fellow developers.
+## `05` — Contribution Activity
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/diksha-dewangan-a50144316/)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dikshadewangan21&bg_color=0d1117&color=B794F4&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
 
-<br/>
+</div>
 
-### 💜 "Code. Create. Learn. Repeat."
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" />
+## `06` — Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/diksha-dewangan-a50144316/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/diksha_dwngn/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-8B5CF6?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+<a href="https://github.com/dikshadewangan21">
+<img src="https://img.shields.io/badge/GitHub-Follow-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+### `BUILD • LEARN • INNOVATE`
+
+*Turning curiosity into code, and ideas into impact.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4B0082,100:090014&height=120&section=footer"/>
 
 </div>
