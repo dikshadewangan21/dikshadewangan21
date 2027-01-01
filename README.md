@@ -1,37 +1,49 @@
 
+<!-- =============== HEADER =============== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:21164A,100:7C3AED&height=170&section=header&text=Diksha%20Dewangan&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descSize=15&descColor=C4B5FD&descAlignY=60"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+Full-Stack+Development;Learning+Artificial+Intelligence;Turning+Problems+Into+Solutions" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=8"/>
 
 <br/>
 
+# DIKSHA DEWANGAN
+
+**Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Reality;Developing+AI-Powered+Applications;Exploring+Backend+Engineering;Learning+Through+Building" />
+
+<br/>
+
+<a href="https://github.com/dikshadewangan21">
+<img src="https://img.shields.io/badge/GitHub-Profile-171717?style=flat-square&logo=github&logoColor=white"/>
+</a>
 <a href="https://www.linkedin.com/in/diksha-dewangan-a50144316/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=flat-square&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-171717?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/u/diksha_dwngn/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-8B5CF6?style=flat-square&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-171717?style=flat-square&logo=leetcode&logoColor=white"/>
 </a>
-<a href="https://github.com/dikshadewangan21">
-<img src="https://img.shields.io/badge/GitHub-Follow-8B5CF6?style=flat-square&logo=github&logoColor=white"/>
-</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=7C3AED&height=2"/>
 
 </div>
 
----
+<!-- =============== ABOUT =============== -->
 
 ## About Me
 
-Hi, I'm **Diksha Dewangan**, a Computer Science undergraduate passionate about software development, backend engineering and Artificial Intelligence.
+I'm **Diksha Dewangan**, a Computer Science undergraduate passionate about building software solutions and exploring emerging technologies.
 
-I enjoy building practical applications, exploring emerging technologies and transforming ideas into working software.
+I enjoy working across frontend development, backend engineering and Artificial Intelligence, with a focus on turning ideas into practical applications.
 
-- 💻 Interested in Software Engineering and Full-Stack Development.
+- 🎓 B.Tech Computer Science & Engineering — SSIPMT, Raipur.
+- 💻 Interested in Software Development and Backend Engineering.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🚀 Building real-world projects and learning through experimentation.
+- 🚀 Building real-world applications and research-oriented projects.
 - 🧩 Practicing Data Structures and Algorithms.
-- 🌱 Continuously improving my technical and problem-solving skills.
 
 ---
 
@@ -41,15 +53,15 @@ I enjoy building practical applications, exploring emerging technologies and tra
 **Frontend Developer Intern**
 
 - Gained practical experience in frontend development.
-- Worked on user-facing web development tasks.
-- Strengthened my understanding of frontend technologies and application development.
+- Worked on user-facing web application development.
+- Strengthened my understanding of frontend technologies.
 
 ### IIIT Naya Raipur
 **Cyber Security Research Intern**
 
 - Gained research-oriented exposure to cybersecurity.
-- Explored cybersecurity concepts and technical investigation.
-- Developed analytical and technical problem-solving skills.
+- Explored security concepts and technical investigation.
+- Developed analytical and problem-solving skills.
 
 ---
 
@@ -57,62 +69,70 @@ I enjoy building practical applications, exploring emerging technologies and tra
 
 **Bachelor of Technology — Computer Science & Engineering**
 
-Shri Shankaracharya Institute of Professional Management & Technology (SSIPMT), Raipur
+Shri Shankaracharya Institute of Professional Management & Technology, Raipur
 
-- University: CSVTU, Bhilai
-- Expected Graduation: May 2027
-- CGPA: 8.68
-
----
-
-## Research & Projects
-
-### ClimateTwin AI — AI-Powered Digital Twin of India's Climate
-
-An AI-powered climate research project focused on district-level climate forecasting, environmental intelligence and climate-risk analysis across Chhattisgarh.
-
-**Research Focus**
-- Climate forecasting using machine learning.
-- Spatio-temporal modelling across 33 districts.
-- Climate–Industry–Agriculture–Water nexus.
-- Forecast uncertainty and climate-risk assessment.
-
-**Technologies:** Python, Machine Learning, LSTM, ST-GNN, React
-
-[GitHub Repository](https://github.com/dikshadewangan21/Climate-Digital-Twin) · [Live Demo](https://climate-digital-twin-blond.vercel.app/)
+| Detail | Information |
+|---|---|
+| University | CSVTU, Bhilai |
+| Graduation | May 2027 |
+| CGPA | 8.68 |
 
 ---
 
 ## Featured Projects
 
+<div align="center">
+
+<a href="https://github.com/dikshadewangan21/PrepPilot">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dikshadewangan21&repo=PrepPilot&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9"/>
+</a>
+
+<a href="https://github.com/dikshadewangan21/Climate-Digital-Twin">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dikshadewangan21&repo=Climate-Digital-Twin&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9"/>
+</a>
+
+</div>
+
 ### 01. PrepPilot
-**AI-Powered Interview Preparation Platform**
+**AI Interview Preparation Platform**
 
-An intelligent interview preparation platform featuring resume analysis, personalized question generation, adaptive difficulty and AI-powered interview evaluation.
+An AI-powered interview preparation platform featuring resume analysis, personalized question generation, adaptive difficulty and AI-based interview evaluation.
 
-**Technologies:** React, Python, FastAPI, SQLAlchemy, SQLite, JWT, LLM APIs
+**Tech Stack:** React · Python · FastAPI · SQLAlchemy · SQLite · JWT · LLM APIs
 
-[GitHub](https://github.com/dikshadewangan21/PrepPilot) · [Live Demo](https://prep-pilot-azure.vercel.app/)
+[Repository](https://github.com/dikshadewangan21/PrepPilot) · [Live Demo](https://prep-pilot-azure.vercel.app/)
 
-### 02. Smart Expense Tracker
+### 02. ClimateTwin AI
+**AI-Powered Digital Twin of India's Climate**
 
-A personal finance application focused on expense management, financial analytics and intelligent financial insights.
+A climate intelligence project focused on district-level forecasting, machine learning and climate-risk analysis across Chhattisgarh.
 
-**Technologies:** React, TypeScript, FastAPI, Backend Development
+**Tech Stack:** Python · Machine Learning · LSTM · ST-GNN · React
 
-[GitHub Repository](https://github.com/dikshadewangan21/Smart-Expense-Tracker)
+[Repository](https://github.com/dikshadewangan21/Climate-Digital-Twin) · [Live Demo](https://climate-digital-twin-blond.vercel.app/)
 
-### 03. Lab-Loop
+### 03. Smart Expense Tracker
+**Personal Finance & Analytics Platform**
 
-A software development project focused on practical application development and engineering workflows.
+A finance management application focused on transaction tracking, financial analytics and intelligent insights.
 
-[GitHub Repository](https://github.com/dikshadewangan21/Lab-Loop)
+**Tech Stack:** React · TypeScript · FastAPI · PostgreSQL
 
-### 04. Moodify
+[Repository](https://github.com/dikshadewangan21/Smart-Expense-Tracker)
 
-An AI-powered web application exploring emotion analysis and personalized mood insights.
+### 04. Lab-Loop
+**Interactive Robotics Learning Platform**
 
-[GitHub Repository](https://github.com/dikshadewangan21/Moodify)
+A practical software project exploring interactive robotics learning and virtual engineering experiences.
+
+[Repository](https://github.com/dikshadewangan21/Lab-Loop)
+
+### 05. Moodify
+**AI-Powered Mood Analysis Application**
+
+A web application exploring emotion analysis and contextual mood insights using AI.
+
+[Repository](https://github.com/dikshadewangan21/Moodify) · [Live Demo](https://moodify-nine-iota.vercel.app/)
 
 ---
 
@@ -132,13 +152,13 @@ An AI-powered web application exploring emotion analysis and personalized mood i
 
 <br/><br/>
 
-**Backend & Database**
+**Backend & Databases**
 
 <img src="https://skillicons.dev/icons?i=fastapi,sqlite,mysql&theme=dark"/>
 
 <br/><br/>
 
-**AI / ML & Tools**
+**AI / ML & Developer Tools**
 
 <img src="https://skillicons.dev/icons?i=pytorch,git,github,vscode&theme=dark"/>
 
@@ -148,33 +168,21 @@ An AI-powered web application exploring emotion analysis and personalized mood i
 
 ## Currently Learning
 
-- Data Structures & Algorithms.
-- Advanced Backend Development.
-- MERN Stack Development.
-- System Design and Software Architecture.
-- AI-powered application development.
+- Data Structures & Algorithms
+- Backend Development and API Design
+- MERN Stack Development
+- System Design
+- AI-powered Application Development
 
 ---
 
-## GitHub Stats & Activity
+## GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dikshadewangan21&show_icons=true&theme=transparent&hide_border=true&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=dikshadewangan21&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshadewangan21&layout=compact&theme=transparent&hide_border=true&title_color=A78BFA&text_color=C9D1D9"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=dikshadewangan21&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dikshadewangan21&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
-
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/dikshadewangan21/dikshadewangan21/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution animation"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dikshadewangan21&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
 
 </div>
 
@@ -185,21 +193,21 @@ An AI-powered web application exploring emotion analysis and personalized mood i
 <div align="center">
 
 <a href="https://www.linkedin.com/in/diksha-dewangan-a50144316/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/diksha_dwngn/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-8B5CF6?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<img src="https://img.shields.io/badge/LeetCode-Profile-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
 <a href="https://github.com/dikshadewangan21">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**BUILD · LEARN · INNOVATE**
+**BUILD WITH PURPOSE · LEARN EVERY DAY**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:21164A,100:0D1117&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:21164A,100:0D1117&height=100&section=footer"/>
 
 </div>
